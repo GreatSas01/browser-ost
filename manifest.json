@@ -1,0 +1,20 @@
+{
+    "manifest_version": 2,
+    "name": "Browser_OST",
+    "version": "1.0",
+    "description": "OST играет пока браузер в фокусе, стоп на сворачивание, рестарт при возврате",
+    "permissions": [
+        "alarms"
+    ],
+    "background": {
+        "page": "background.html",
+        "persistent": true
+    },
+    "browser_action": {
+        "default_title": "OST: стоп/пуск",
+        "default_icon": "icon.png"
+    },
+    "icons": {
+        "48": "icon.png"
+    }
+}

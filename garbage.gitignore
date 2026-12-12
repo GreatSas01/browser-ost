@@ -1,0 +1,11 @@
+# Личные/копирайтные файлы
+ost.mp3
+*.mp3
+cover.jpg
+icon.png
+
+# Служебное
+.DS_Store
+Thumbs.db
+web-exi-artifacts/
+node_modules/
